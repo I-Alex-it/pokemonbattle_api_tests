@@ -1,4 +1,6 @@
 from configs.constants import BASE_URL
+from helpers.file_helpers import load_yaml
+from jsonschema import validate
 
 
 def get_alive_pokemons(api_session, trainer_id):
@@ -54,3 +56,22 @@ def get_pokemon_name(api_session, pokemon_id):
     pokemon = response.json()
     assert "name" in pokemon
     return pokemon["name"]
+
+def get_battle(api_session):
+    """Получает информацию о битвах"""
+    response = api_session.get(BASE_URL + "/battle")
+    assert response.status_code == 200
+    body = response.json()
+    template = load_yaml("get_pokemon_battle.yml")
+    validate(body, template)
+    return body
+
+
+def get_achievements(api_session):
+    """Получает список достижений и проверяет схему"""
+    response = api_session.get(BASE_URL + "/achievements")
+    assert response.status_code == 200, f"Ожидался 200, получен {response.status_code}"
+    body = response.json()
+    template = load_yaml("get_achievements.yml")
+    validate(body, template)
+    return body
