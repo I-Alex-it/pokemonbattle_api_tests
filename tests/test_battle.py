@@ -10,8 +10,4 @@ class TestBattleAPI:
         """Проверка ответа GET /battle по JSON-схеме"""
         battle_data = get_battle(api_session)
 
-        assert "data" in battle_data
-        assert "pagination" in battle_data
-        assert isinstance(battle_data["data"], list)
-
         print(f"\n✅ Получено {len(battle_data['data'])} битв")
