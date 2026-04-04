@@ -1,0 +1,1 @@
+{'data': [{'slug': 'beginning', 'is_reached': False}, {'slug': 'out_of_battles', 'is_reached': False}, {'slug': 'self_knockout', 'is_reached': False}, {'slug': 'max_level'}, {'slug': 'one_vs_seven', 'is_reached': False}, {'slug': 'five_battles', 'is_reached': False}, {'slug': 'three_defends', 'is_reached': False}]}
