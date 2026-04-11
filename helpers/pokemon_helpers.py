@@ -23,6 +23,8 @@ def knockout_pokemons(api_session, trainer_id):
             BASE_URL + "/pokemons/knockout",
             json={"pokemon_id": str(pokemon_id)}
         )
+        print(f"Статус: {response.status_code}")
+        print(f"Тело ответа: {response.text}")
         assert response.status_code == 200
 
     pokemons_after = get_alive_pokemons(api_session, trainer_id)

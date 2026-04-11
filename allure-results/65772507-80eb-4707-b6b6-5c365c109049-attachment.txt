@@ -1,0 +1,27 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/achievements?is_reached=not_a_boolean
+Method: GET
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "d0009277fb1d00e7a358a99c1cb306e3"
+}
+Body: None
+
+Response:
+Status code: 422
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sat, 04 Apr 2026 16:12:08 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "184",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "e9af93e577e110f46b74be040f46e3a6"
+}
+Body: {
+    "status": "error",
+    "message": "[{'type': 'bool_parsing', 'loc': ('query', 'is_reached'), 'msg': 'Input should be a valid boolean, unable to interpret input', 'input': 'not_a_boolean'}]"
+}

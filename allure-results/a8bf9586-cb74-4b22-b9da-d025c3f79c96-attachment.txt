@@ -1,0 +1,39 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons?trainer_id=60020&status=1
+Method: GET
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "d0009277fb1d00e7a358a99c1cb306e3"
+}
+Body: None
+
+Response:
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sat, 04 Apr 2026 16:12:08 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "165",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "df9abe5ce5f860ca7c7caf8bd10c3c2e"
+}
+Body: {
+    "status": "success",
+    "data": [
+        {
+            "id": "1362507",
+            "name": "namer",
+            "stage": "1",
+            "photo_id": 946,
+            "attack": 1,
+            "trainer_id": "60020",
+            "status": 1,
+            "in_pokeball": 0
+        }
+    ],
+    "next_page": false
+}
