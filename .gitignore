@@ -12,3 +12,7 @@ venv/
 
 # Testing
 .pytest_cache/
+
+# Allure
+allure-results/
+allure-report/

@@ -73,3 +73,4 @@ def prepare_and_clear_battle(api_session):
             BASE_URL + "/pokemons/knockout",
             json={"pokemon_id": pokemon_id}
         )
+        assert response.status_code == 200
