@@ -9,7 +9,7 @@ from helpers.pokemon_helpers import (
     get_pokemon_name
 )
 
-
+@pytest.mark.api
 @allure.suite("Тесты для эндпоинта /pokemons")
 class TestPokemonNameChange:
     """Тесты для изменения имени покемона"""

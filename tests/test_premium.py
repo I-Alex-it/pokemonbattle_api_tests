@@ -10,7 +10,7 @@ def cleanup_premium(api_session):
     # Отменяем премиум после теста
     api_session.post(LAVKA_BASE_URL + "/cancel_premium")
 
-
+@pytest.mark.api
 @allure.suite("Тесты покупки Premium")
 class TestPremiumPurchase:
 

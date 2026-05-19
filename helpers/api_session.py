@@ -9,9 +9,7 @@ import requests
 class ApiSession:
     """Обёртка над requests.Session с логированием в Allure и обработкой rate limiter."""
 
-    def __init__(self, session: requests.Session = None):
-        if session is None:
-            session = requests.Session()
+    def __init__(self, session: requests.Session):
         self.session = session
 
     def _send(self, method: str, url: str, **kwargs):

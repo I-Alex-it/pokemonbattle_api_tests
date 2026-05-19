@@ -2,6 +2,8 @@ import allure
 import pytest
 from configs.constants import BASE_URL, TRAINER_ID
 
+
+@pytest.mark.api
 @allure.suite("Тесты для эндпоинта /trainers")
 class TestTrainersAPI:
     """Тесты для эндпоинта /trainers"""
