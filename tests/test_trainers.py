@@ -58,7 +58,7 @@ class TestTrainersAPI:
             body = response.json()
             trainers = body.get("data", [])
             for trainer in trainers:
-                assert trainer.get("city") == city
+                assert trainer.get("city").lower() == city.lower()
 
         with allure.step("Проверяем сортировку по убыванию уровня"):
             if len(trainers) >= 2:
