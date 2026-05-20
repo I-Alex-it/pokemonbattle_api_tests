@@ -66,11 +66,6 @@ tests:
     - apt-get install -y --no-install-recommends default-jre-headless nodejs npm
     - npm install -g allure --unsafe-perm=true
 
-    - echo "Создание .env файла для CI"
-    - echo "LOGIN=rabotnik.it94@mail.ru" >> .env
-    - echo "PASSWORD=H2fix6ks12" >> .env
-    - echo "TRAINER_TOKEN=d0009277fb1d00e7a358a99c1cb306e3" >> .env
-
     - echo "Установка зависимостей"
     - pip install --upgrade pip
     - pip install -r requirements.txt
@@ -99,7 +94,7 @@ tests:
 trigger-e2e-tests:
   stage: tests
   trigger:
-    project: deymos/pokemonbattle_e2e_tests
+    project: "734"
     branch: main
     strategy: depend
   rules:
