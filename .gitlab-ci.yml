@@ -94,7 +94,7 @@ tests:
 trigger-e2e-tests:
   stage: tests
   trigger:
-    project: 734
+    project: deymos/pokemonbattle_e2e_tests
     branch: main
     strategy: depend
   rules:
