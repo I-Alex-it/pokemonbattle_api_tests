@@ -96,7 +96,7 @@ trigger-e2e-tests:
   trigger:
     project: python-auto-qa/workspaces/deymos/PTASA/pokemonbattle_e2e_tests
     branch: main
-  strategy: depend
+    strategy: depend
   rules:
     - when: always
 
